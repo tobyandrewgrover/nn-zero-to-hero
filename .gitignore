@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models (see src/namegen/checkpoint.py)
+checkpoints/
+
+# macOS
+.DS_Store
+
+# Downloaded datasets
+shakespeare/data/
